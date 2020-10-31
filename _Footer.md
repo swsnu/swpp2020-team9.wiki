@@ -105,9 +105,13 @@
 # 5.Implementation Plan
 
 Sprint2: Implement frontend feature
+
 Sprint3: Implement backend feature
+
 Sprint4: Integrate frontend & backend
+
 Sprint5: Machine learning appliance & debugging
+
 Sprint6: Test
 
 # 6.Testing Plan
