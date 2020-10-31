@@ -1,0 +1,1 @@
+[Design & planning](https://github.com/swsnu/swpp2020-team9/wiki/Design-&-planning)
