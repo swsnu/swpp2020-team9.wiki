@@ -1,8 +1,8 @@
-#1.Models
+# 1.Models
 
-##2.View
+## 2.View
 
-###3.Front-end Design
+### 3.Front-end Design
 
 ####4.Backend Design
 
