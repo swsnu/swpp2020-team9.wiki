@@ -2,6 +2,7 @@
 ![models](https://github.com/swsnu/swpp2020-team9/blob/master/wiki/models.PNG)
 
 # 2.View
+![view](https://github.com/swsnu/swpp2020-team9/blob/master/wiki/view.PNG)
 
 <https://wireframe.cc/pro/pp/d7021e9bc388174>
 
@@ -49,7 +50,7 @@
 
 
 # 3.Front-end Design
-
+![front-end](https://github.com/swsnu/swpp2020-team9/blob/master/wiki/front-end.PNG)
 
 1.signin
 - goSignUpHandler : When signup-button is clicked, redirect to signup page
@@ -99,7 +100,7 @@
 - scrollDownGalleryHandler : When scrolldown-gallery-button is clicked, scrolldown gallery and show other images for this plan.
 
 # 4.Backend Design
-
+![back-end](https://github.com/swsnu/swpp2020-team9/blob/master/wiki/back-end.PNG)
 
 # 5.Implementation Plan
 
