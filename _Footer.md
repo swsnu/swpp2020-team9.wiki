@@ -1,5 +1,5 @@
 # 1.Models
-[logo]: https://github.com/swsnu/swpp2020-team9/blob/master/wiki/models.PNG
+![models](https://github.com/swsnu/swpp2020-team9/blob/master/wiki/models.PNG)
 
 # 2.View
 
